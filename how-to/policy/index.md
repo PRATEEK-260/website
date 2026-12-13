@@ -237,7 +237,7 @@ adherence:
   non-compliance: "Non-compliance is reported to responsible contacts and tracked in issue tracker; critical failures block deployment."
 ```
 
-The example evaluation method runs checks with [Privateer](https://github.com/privateerproj/pvtr), a Layer 5 evaluation framework. Any tool your organization uses for automated checks works here.
+The automated evaluation method runs checks with [Privateer](https://github.com/privateerproj/pvtr), a Layer 5 evaluation framework. Any tool your organization uses for automated checks works here.
 
 ### Step 7: Validation
 
